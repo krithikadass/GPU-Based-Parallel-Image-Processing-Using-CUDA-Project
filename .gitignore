@@ -1,0 +1,9 @@
+image_processor
+__pycache__/
+*.pyc
+.DS_Store
+.vscode/
+data/images/*
+!data/images/README.md
+results/*
+!results/.gitkeep
