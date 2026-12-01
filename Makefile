@@ -4,8 +4,8 @@ TARGET = image_processor
 
 all: $(TARGET)
 
-$(TARGET): src/main.cu include/stb_image.h include/stb_image_write.h
-	$(NVCC) $(NVCC_FLAGS) -Iinclude src/main.cu -o $(TARGET)
+$(TARGET): main.cu stb_image.h stb_image_write.h
+	$(NVCC) $(NVCC_FLAGS) -I. main.cu -o $(TARGET)
 
 clean:
 	rm -f $(TARGET)
